@@ -1,0 +1,9 @@
+logs/*
+!logs/.gitkeep
+results_from_tacc/
+.Rhistory
+.DS_Store
+
+# MultiQC raw data: 30 MB and full of cluster paths; sample QC is in results/de/sample_qc.csv
+results/qc/multiqc_data/
+config/paths.local.sh

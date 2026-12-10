@@ -1,0 +1,5 @@
+contrast,n_checks,eligible,failed_targets
+ANGPTL3_vs_CTRL,1,TRUE,""
+DOUBLE_vs_CTRL,2,FALSE,PCSK9
+PCSK9_vs_CTRL,1,FALSE,PCSK9
+interaction,2,FALSE,PCSK9

@@ -1,0 +1,5 @@
+contrast,genes_tested,n_sig,n_up,n_down,published_n_sig,knockdown_gate
+ANGPTL3_vs_CTRL,17503,1529,725,804,192,passed
+PCSK9_vs_CTRL,17503,737,433,304,88,partial knockdown (PCSK9)
+DOUBLE_vs_CTRL,17503,1779,867,912,219,partial knockdown (PCSK9)
+interaction,17503,109,34,75,,partial knockdown (PCSK9)

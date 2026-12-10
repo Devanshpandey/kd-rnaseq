@@ -1,0 +1,10 @@
+# Copy to config/paths.local.sh and edit. That file is ignored by git.
+export KD_CODE=${KD_CODE:-/path/to/kd-rnaseq}              # this repo on the cluster
+export KD_DATA=${KD_DATA:-/path/to/scratch/kd-rnaseq}      # FASTQ, reference, Salmon output, results
+export KD_ENV=${KD_ENV:-/path/to/envs/kd-rnaseq}           # conda environment prefix
+export CONDA_BASE=${CONDA_BASE:-/path/to/conda}            # conda installation (for activation)
+export KD_ACCOUNT=${KD_ACCOUNT:-your_slurm_account}
+export KD_REMOTE=${KD_REMOTE:-user@cluster}                # ssh host used by scripts/sync_to_tacc.sh
+# Only needed by scripts/00_env.slurm (building the environment):
+export MM=${MM:-/path/to/micromamba}
+export MAMBA_ROOT_PREFIX=${MAMBA_ROOT_PREFIX:-/path/to/micromamba/root}

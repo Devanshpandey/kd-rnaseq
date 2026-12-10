@@ -1,0 +1,4 @@
+contrast,n_sig_primary,n_sig_rep_adjusted,n_sig_both,stat_correlation
+ANGPTL3_vs_CTRL,1529,1639,1369,0.983375688164142
+PCSK9_vs_CTRL,737,836,641,0.984630482934983
+DOUBLE_vs_CTRL,1779,1857,1567,0.982279920439323

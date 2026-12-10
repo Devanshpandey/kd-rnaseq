@@ -1,0 +1,17 @@
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - salmon=1.10.3
+  - fastp=0.24.0
+  - multiqc
+  - r-base=4.4
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-apeglm
+  - bioconductor-fgsea
+  - r-data.table
+  - r-jsonlite
+  - r-matrixstats
+  - r-testthat
+  - r-ggplot2

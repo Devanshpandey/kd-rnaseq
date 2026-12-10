@@ -1,0 +1,2 @@
+genes,stat_correlation,note,sig_in_both,same_direction,n_sig_a3,n_sig_p9,n_sig_direct_contrast
+17503,0.483154959002832,"both contrasts share the same 3 controls, so a correlation near 0.5 is expected with no shared biology",308,296,1529,737,1140
